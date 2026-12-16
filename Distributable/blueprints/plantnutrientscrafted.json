@@ -8,7 +8,7 @@
     "RequiresLitFire": false,
     "RequiresLight": true,
     "CraftedResult": "GEAR_PlantNutrientsCrafted",
-    "CraftedResultCount": 1,
+    "CraftedResultCount": 3,
     "DurationMinutes": 15,
     "CraftingAudio": "Play_HarvestingPlants",
     "AppliedSkill" : "None",
