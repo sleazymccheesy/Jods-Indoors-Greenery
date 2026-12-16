@@ -23,7 +23,7 @@
 	"ModHarvestableBehaviour": {
                                 "Audio" : "Play_HarvestingPlants",
                                 "Minutes" : 15,
-                                "YieldCounts" : [2,2,1],
+                                "YieldCounts" : [3,3,1],
                                 "YieldNames" : ["GEAR_CattailStalk", "GEAR_CattailTinder", "GEAR_DirtPot"],
                                 "RequiredToolNames" : []
                             },
